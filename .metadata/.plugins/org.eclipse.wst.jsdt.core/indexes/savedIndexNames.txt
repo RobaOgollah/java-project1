@@ -1,0 +1,10 @@
+INDEX VERSION 1.4+D:\javaRoba\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2019471388.index
+274191166.index
+1029787977.index
+1713546195.index
+95510246.index
+2769122996.index
+2182395567.index
+3555973059.index
+1417774020.index
